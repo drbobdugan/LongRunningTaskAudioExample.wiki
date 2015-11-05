@@ -14,18 +14,16 @@ Once the `Play` button is pressed the first audio file will be played.  The numb
 
 While application is in background and suspended (e.g. press the home button and swipe to another application) AND audio file is playing, iOS treat the application as a long-running background task with INFINITE time.  Console output from the time observer method verifies this:
 
-<pre>
-2015-11-05 10:01:36.280 LongRunningTaskAudioExample[1432:374243] -[AppDelegate application:didFinishLaunchingWithOptions:]
-2015-11-05 10:01:36.407 LongRunningTaskAudioExample[1432:374243] -[AppDelegate applicationDidBecomeActive:]
-2015-11-05 10:01:44.317 LongRunningTaskAudioExample[1432:374243] -[AppDelegate applicationWillResignActive:]
-2015-11-05 10:01:44.321 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.94
-2015-11-05 10:01:44.324 LongRunningTaskAudioExample[1432:374243] State: Inactive, BackgroundTimeRemaining: Infinite
-2015-11-05 10:01:44.331 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.95
-2015-11-05 10:01:44.332 LongRunningTaskAudioExample[1432:374243] State: Inactive, BackgroundTimeRemaining: Infinite
-2015-11-05 10:01:44.341 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.96
-2015-11-05 10:01:44.343 LongRunningTaskAudioExample[1432:374243] State: Inactive, BackgroundTimeRemaining: Infinite
-2015-11-05 10:01:44.351 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.97
-2015-11-05 10:01:44.352 LongRunningTaskAudioExample[1432:374243] State: Inactive, BackgroundTimeRemaining: Infinite
-2015-11-05 10:01:44.361 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.98
-...
-</pre>
+    2015-11-05 10:01:36.280 LongRunningTaskAudioExample[1432:374243] -[AppDelegate application:didFinishLaunchingWithOptions:]
+    2015-11-05 10:01:36.407 LongRunningTaskAudioExample[1432:374243] -[AppDelegate applicationDidBecomeActive:]
+    2015-11-05 10:01:44.317 LongRunningTaskAudioExample[1432:374243] -[AppDelegate applicationWillResignActive:]
+    2015-11-05 10:01:44.321 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.94
+    2015-11-05 10:01:44.324 LongRunningTaskAudioExample[1432:374243] State: Inactive, BackgroundTimeRemaining: Infinite
+    2015-11-05 10:01:44.331 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.95
+    2015-11-05 10:01:44.332 LongRunningTaskAudioExample[1432:374243] State: Inactive, BackgroundTimeRemaining: Infinite
+    2015-11-05 10:01:44.341 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.96
+    2015-11-05 10:01:44.343 LongRunningTaskAudioExample[1432:374243] State: Inactive, BackgroundTimeRemaining: Infinite
+    2015-11-05 10:01:44.351 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.97
+    2015-11-05 10:01:44.352 LongRunningTaskAudioExample[1432:374243] State: Inactive, BackgroundTimeRemaining: Infinite
+    2015-11-05 10:01:44.361 LongRunningTaskAudioExample[1432:374243] App is backgrounded, music time is: 4.98
+    ...
