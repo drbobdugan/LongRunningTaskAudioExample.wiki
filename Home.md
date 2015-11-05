@@ -1,6 +1,6 @@
 ## LongRunningTaskAudioExample
 
-A minimized project that demonstrates how create a long running background task using audio.  The bulk of the project is a minimally modified version of **The Backgrounder** application by Gustavo Ambrozio [link](https://github.com/gpambrozio/TheBackgrounder.git).  Comments were added, code to detect when app was in the background was added, and deprecated code was updated.
+A minimized project that demonstrates how create a long running iOS background task using audio.  The bulk of the project is a minimally modified version of **The Backgrounder** application by Gustavo Ambrozio [link](https://github.com/gpambrozio/TheBackgrounder.git).  Comments were added, code to detect when app was in the background was added, and deprecated code was updated.
 
 The project can be run from xcode (lots of good debugging feedback) or standalone. After downloading, building, and running the project you will see a simple UI:
 
